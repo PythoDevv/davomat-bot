@@ -106,3 +106,18 @@ async def overview(x_init_data: str = Header(...)):
 @api.get("/guide")
 async def guide():
     return [dict(g) for g in await models.list_guide()]
+
+
+@api.post("/user/language")
+async def set_language(lang: str = Body(..., embed=True), x_init_data: str = Header(...)):
+    if lang not in ("en", "ru", "uz"):
+        raise HTTPException(400)
+    try:
+        data = parse_init_data(x_init_data, settings.bot_token)
+    except Exception:
+        raise HTTPException(401, "bad initData")
+    u = data["user"]
+    name = (u.get("first_name", "") + " " + u.get("last_name", "")).strip()
+    await models.upsert_user(int(u["id"]), name, u.get("username"))  # ensure row exists
+    await models.set_language(int(u["id"]), lang)
+    return {"ok": True}
