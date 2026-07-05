@@ -1,0 +1,35 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "menu.my_classrooms"
+msgstr "📚 Мои классы"
+
+msgid "menu.create_classroom"
+msgstr "➕ Создать класс"
+
+msgid "menu.guide"
+msgstr "📖 Руководство"
+
+msgid "menu.open_webapp"
+msgstr "🌐 Открыть WebApp"
+
+msgid "menu.admin"
+msgstr "🛠 Админ панель"
+
+msgid "menu.language"
+msgstr "🌍 Язык"
+
+msgid "attendance.start"
+msgstr "▶️ Начать урок"
+
+msgid "attendance.confirm"
+msgstr "✅ Подтвердить"
+
+msgid "attendance.broadcast"
+msgstr "Урок начался. Подтвердите, что вы на занятии!"
+
+msgid "attendance.confirmed"
+msgstr "✅ Принято. Спасибо!"
+
+msgid "attendance.stats"
+msgstr "📊 Статистика"

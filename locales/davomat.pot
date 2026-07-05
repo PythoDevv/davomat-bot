@@ -1,0 +1,35 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "menu.my_classrooms"
+msgstr ""
+
+msgid "menu.create_classroom"
+msgstr ""
+
+msgid "menu.guide"
+msgstr ""
+
+msgid "menu.open_webapp"
+msgstr ""
+
+msgid "menu.admin"
+msgstr ""
+
+msgid "menu.language"
+msgstr ""
+
+msgid "attendance.start"
+msgstr ""
+
+msgid "attendance.confirm"
+msgstr ""
+
+msgid "attendance.broadcast"
+msgstr ""
+
+msgid "attendance.confirmed"
+msgstr ""
+
+msgid "attendance.stats"
+msgstr ""

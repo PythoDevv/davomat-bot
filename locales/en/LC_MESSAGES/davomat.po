@@ -1,0 +1,35 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "menu.my_classrooms"
+msgstr "📚 My classrooms"
+
+msgid "menu.create_classroom"
+msgstr "➕ Create classroom"
+
+msgid "menu.guide"
+msgstr "📖 Guide"
+
+msgid "menu.open_webapp"
+msgstr "🌐 Open WebApp"
+
+msgid "menu.admin"
+msgstr "🛠 Admin panel"
+
+msgid "menu.language"
+msgstr "🌍 Language"
+
+msgid "attendance.start"
+msgstr "▶️ Start lesson"
+
+msgid "attendance.confirm"
+msgstr "✅ Confirm"
+
+msgid "attendance.broadcast"
+msgstr "The lesson has started. Please confirm you are in class!"
+
+msgid "attendance.confirmed"
+msgstr "✅ Recorded. Thank you!"
+
+msgid "attendance.stats"
+msgstr "📊 Statistics"

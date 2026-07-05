@@ -1,0 +1,35 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "menu.my_classrooms"
+msgstr "📚 Darsxonalarim"
+
+msgid "menu.create_classroom"
+msgstr "➕ Darsxona ochish"
+
+msgid "menu.guide"
+msgstr "📖 Qo'llanma"
+
+msgid "menu.open_webapp"
+msgstr "🌐 WebApp'ni ochish"
+
+msgid "menu.admin"
+msgstr "🛠 Admin panel"
+
+msgid "menu.language"
+msgstr "🌍 Til"
+
+msgid "attendance.start"
+msgstr "▶️ Dars boshlandi"
+
+msgid "attendance.confirm"
+msgstr "✅ Tasdiqlash"
+
+msgid "attendance.broadcast"
+msgstr "Dars boshlandi. Darsda ekaningizni tasdiqlang!"
+
+msgid "attendance.confirmed"
+msgstr "✅ Qabul qilindi. Rahmat!"
+
+msgid "attendance.stats"
+msgstr "📊 Statistika"
