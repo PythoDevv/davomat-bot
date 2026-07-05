@@ -37,21 +37,32 @@ cp .env.example .env
 pybabel compile -d locales -D davomat
 
 # 5. Ishga tushirish
-python main.py
+python run_polling.py     # eng oddiy: faqat bot, polling, web/webapp kerakmas
+#   yoki
+python main.py            # to'liq: bot + WebApp/webhook server
 ```
 
 Baza jadvallari birinchi ishga tushishda avtomatik yaratiladi.
+Docker **shart emas** — Dockerfile shunchaki qulaylik uchun.
 
-## Ishlash rejimlari (`.env` → `MODE`)
+## Ishlash rejimlari
 
-### polling (oddiy, public URL kerakmas)
+### `run_polling.py` — eng oddiy (tavsiya, server uchun)
 
+Faqat bot, polling. FastAPI/uvicorn/WebApp umuman ishga tushmaydi. Kerak: `BOT_TOKEN`,
+`DATABASE_URL`. Bot ichidagi tugmalar to'liq ishlaydi.
+
+```bash
+python run_polling.py
 ```
-MODE=polling
-```
-`python main.py` — bot polling'da, WebApp esa `http://HOST:PORT` da.
 
-### webhook (FastAPI, production)
+### `main.py` — to'liq (WebApp / webhook kerak bo'lsa)
+
+`.env` → `MODE`:
+
+**polling** (public URL kerakmas): `MODE=polling` — bot polling'da, WebApp `http://HOST:PORT` da.
+
+**webhook** (production, `main.py`):
 
 ```
 MODE=webhook
