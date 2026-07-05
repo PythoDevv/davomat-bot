@@ -1,0 +1,15 @@
+# secrets / env
+.env
+*.env
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# compiled gettext catalogs (built via `pybabel compile`)
+*.mo
+
+# local db dumps
+*.sql.bak
